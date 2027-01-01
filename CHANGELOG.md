@@ -64,6 +64,7 @@ All notable changes to nanoMuse. The format follows [Keep a Changelog](https://k
 - Added Xero to the connectors catalogue. Its authorization server offers no dynamic registration, so the entry uses the person's own Xero OAuth app (`clientIdRequired`). The entry pins the scopes a sign-in asks for, starting read-only: the read scope of each tool group, plus the sign-in scopes, instead of everything Xero advertises. The phones' copies of the catalogue were regenerated.
 - Added Lemlist to the connectors catalogue, signing in with an API key (`X-API-Key`) from Settings → Team → Integrations, against the server address in Lemlist's setup guide (`https://app.lemlist.com/mcp`). The phones' copies of the catalogue were regenerated.
 - Added Gmail to the connectors catalogue, with the person's own Google Cloud OAuth client (`clientIdRequired`). The entry requests only the read-only Gmail scope, and the desktop guide now documents the Google Cloud app setup. The phones' copies of the catalogue were regenerated.
+- Added the remaining six Google Workspace servers to the connectors catalogue: Google Calendar, Google Drive, Google Docs, Google Sheets, Google Slides and Google Tasks, each with the person's own Google Cloud OAuth client (`clientIdRequired`). The phones' copies of the catalogue were regenerated.
 
 ### Android and iOS
 

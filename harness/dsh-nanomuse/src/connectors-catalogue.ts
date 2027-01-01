@@ -93,6 +93,20 @@ export const CATALOGUE: CatalogueEntry[] = [
     about: { en: 'Your Printify shops, products and orders.', zh: '你的 Printify 店铺、商品与订单。' } },
   { id: 'lemlist', name: 'Lemlist', category: 'work', url: 'https://app.lemlist.com/mcp', auth: { kind: 'key', header: 'X-API-Key', where: 'Settings → Team → Integrations → API key' }, docs: 'https://developer.lemlist.com/mcp/setup', color: '#316BFF',
     about: { en: 'Campaigns, leads and activities in lemlist.', zh: 'lemlist 里的营销活动、潜在客户与动态。' } },
+  // Google's Workspace MCP servers are generally available, but Google offers no
+  // dynamic registration: each person creates an OAuth client in their own Google
+  // Cloud project with the matching MCP API enabled, so these are
+  // clientIdRequired like the other bring-your-own-app entries.
+  { id: 'google-calendar', name: 'Google Calendar', category: 'work', url: 'https://calendarmcp.googleapis.com/mcp/v1', auth: { kind: 'oauth', clientIdRequired: true, developer: 'https://console.cloud.google.com/apis/credentials' }, docs: 'https://developers.google.com/workspace/guides/configure-mcp-servers', color: '#4285F4',
+    about: { en: 'Events and calendars: read, create and update them.', zh: '读取、创建和更新日历与日程。' } },
+  { id: 'google-docs', name: 'Google Docs', category: 'work', url: 'https://docsmcp.googleapis.com/mcp/v1', auth: { kind: 'oauth', clientIdRequired: true, developer: 'https://console.cloud.google.com/apis/credentials' }, docs: 'https://developers.google.com/workspace/guides/configure-mcp-servers', color: '#4285F4',
+    about: { en: 'Read and edit your Google Docs.', zh: '阅读和编辑你的 Google 文档。' } },
+  { id: 'google-sheets', name: 'Google Sheets', category: 'work', url: 'https://sheetsmcp.googleapis.com/mcp/v1', auth: { kind: 'oauth', clientIdRequired: true, developer: 'https://console.cloud.google.com/apis/credentials' }, docs: 'https://developers.google.com/workspace/guides/configure-mcp-servers', color: '#34A853',
+    about: { en: 'Read and edit your Google Sheets.', zh: '阅读和编辑你的 Google 表格。' } },
+  { id: 'google-slides', name: 'Google Slides', category: 'work', url: 'https://slidesmcp.googleapis.com/mcp/v1', auth: { kind: 'oauth', clientIdRequired: true, developer: 'https://console.cloud.google.com/apis/credentials' }, docs: 'https://developers.google.com/workspace/guides/configure-mcp-servers', color: '#FBBC04',
+    about: { en: 'Read and edit your Google Slides decks.', zh: '阅读和编辑你的 Google 幻灯片。' } },
+  { id: 'google-tasks', name: 'Google Tasks', category: 'work', url: 'https://tasksmcp.googleapis.com/mcp/v1', auth: { kind: 'oauth', clientIdRequired: true, developer: 'https://console.cloud.google.com/apis/credentials' }, docs: 'https://developers.google.com/workspace/guides/configure-mcp-servers', color: '#2684FC',
+    about: { en: 'Your Google Tasks lists and to-dos.', zh: '你的 Google 任务清单与待办。' } },
 
   // ---- talk
   { id: 'slack', name: 'Slack', category: 'talk', url: 'https://mcp.slack.com/mcp', auth: { kind: 'oauth', clientIdRequired: true, developer: 'https://api.slack.com/apps' }, docs: 'https://docs.slack.dev/ai/mcp-server/', color: '#4A154B',
@@ -211,6 +225,8 @@ export const CATALOGUE: CatalogueEntry[] = [
     about: { en: 'Files, folders and their contents in Box.', zh: 'Box 里的文件、文件夹与内容。' } },
   { id: 'egnyte', name: 'Egnyte', category: 'files', url: 'https://mcp-server.egnyte.com/mcp', auth: { kind: 'oauth' }, docs: 'https://developers.egnyte.com/docs/mcp', color: '#00A0DF',
     about: { en: 'Search, read and upload in your Egnyte.', zh: '在 Egnyte 里搜索、阅读和上传。' } },
+  { id: 'google-drive', name: 'Google Drive', category: 'files', url: 'https://drivemcp.googleapis.com/mcp/v1', auth: { kind: 'oauth', clientIdRequired: true, developer: 'https://console.cloud.google.com/apis/credentials' }, docs: 'https://developers.google.com/workspace/guides/configure-mcp-servers', color: '#4285F4',
+    about: { en: 'Files and folders in your Drive: search, read and comment.', zh: '搜索、阅读和评论 Drive 里的文件与文件夹。' } },
 
   // ---- search and the web
   { id: 'exa', name: 'Exa', category: 'search', url: 'https://mcp.exa.ai/mcp', auth: { kind: 'none' }, docs: 'https://docs.exa.ai/reference/exa-mcp', color: '#1F2937',

@@ -361,6 +361,91 @@
       }
     },
     {
+      "id": "google-calendar",
+      "name": "Google Calendar",
+      "category": "work",
+      "url": "https://calendarmcp.googleapis.com/mcp/v1",
+      "auth": {
+        "kind": "oauth",
+        "clientIdRequired": true,
+        "developer": "https://console.cloud.google.com/apis/credentials"
+      },
+      "docs": "https://developers.google.com/workspace/guides/configure-mcp-servers",
+      "color": "#4285F4",
+      "about": {
+        "en": "Events and calendars: read, create and update them.",
+        "zh": "读取、创建和更新日历与日程。"
+      }
+    },
+    {
+      "id": "google-docs",
+      "name": "Google Docs",
+      "category": "work",
+      "url": "https://docsmcp.googleapis.com/mcp/v1",
+      "auth": {
+        "kind": "oauth",
+        "clientIdRequired": true,
+        "developer": "https://console.cloud.google.com/apis/credentials"
+      },
+      "docs": "https://developers.google.com/workspace/guides/configure-mcp-servers",
+      "color": "#4285F4",
+      "about": {
+        "en": "Read and edit your Google Docs.",
+        "zh": "阅读和编辑你的 Google 文档。"
+      }
+    },
+    {
+      "id": "google-sheets",
+      "name": "Google Sheets",
+      "category": "work",
+      "url": "https://sheetsmcp.googleapis.com/mcp/v1",
+      "auth": {
+        "kind": "oauth",
+        "clientIdRequired": true,
+        "developer": "https://console.cloud.google.com/apis/credentials"
+      },
+      "docs": "https://developers.google.com/workspace/guides/configure-mcp-servers",
+      "color": "#34A853",
+      "about": {
+        "en": "Read and edit your Google Sheets.",
+        "zh": "阅读和编辑你的 Google 表格。"
+      }
+    },
+    {
+      "id": "google-slides",
+      "name": "Google Slides",
+      "category": "work",
+      "url": "https://slidesmcp.googleapis.com/mcp/v1",
+      "auth": {
+        "kind": "oauth",
+        "clientIdRequired": true,
+        "developer": "https://console.cloud.google.com/apis/credentials"
+      },
+      "docs": "https://developers.google.com/workspace/guides/configure-mcp-servers",
+      "color": "#FBBC04",
+      "about": {
+        "en": "Read and edit your Google Slides decks.",
+        "zh": "阅读和编辑你的 Google 幻灯片。"
+      }
+    },
+    {
+      "id": "google-tasks",
+      "name": "Google Tasks",
+      "category": "work",
+      "url": "https://tasksmcp.googleapis.com/mcp/v1",
+      "auth": {
+        "kind": "oauth",
+        "clientIdRequired": true,
+        "developer": "https://console.cloud.google.com/apis/credentials"
+      },
+      "docs": "https://developers.google.com/workspace/guides/configure-mcp-servers",
+      "color": "#2684FC",
+      "about": {
+        "en": "Your Google Tasks lists and to-dos.",
+        "zh": "你的 Google 任务清单与待办。"
+      }
+    },
+    {
       "id": "slack",
       "name": "Slack",
       "category": "talk",
@@ -1192,6 +1277,23 @@
       "about": {
         "en": "Search, read and upload in your Egnyte.",
         "zh": "在 Egnyte 里搜索、阅读和上传。"
+      }
+    },
+    {
+      "id": "google-drive",
+      "name": "Google Drive",
+      "category": "files",
+      "url": "https://drivemcp.googleapis.com/mcp/v1",
+      "auth": {
+        "kind": "oauth",
+        "clientIdRequired": true,
+        "developer": "https://console.cloud.google.com/apis/credentials"
+      },
+      "docs": "https://developers.google.com/workspace/guides/configure-mcp-servers",
+      "color": "#4285F4",
+      "about": {
+        "en": "Files and folders in your Drive: search, read and comment.",
+        "zh": "搜索、阅读和评论 Drive 里的文件与文件夹。"
       }
     },
     {
